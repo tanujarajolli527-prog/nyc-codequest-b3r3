@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DropPoint — Dashboard</title>
+<link rel="stylesheet" href="index.css">
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="eyebrow">DropPoint · Dashboard</div>
+    <h1>DROP POINT</h1>
+  </header>
+
+  <div class="grid">
+    <div class="beacon-card">
+      <div class="scan-label">Scan to drop</div>
+      <div class="reticle">
+        <span class="corner tl"></span><span class="corner tr"></span>
+        <span class="corner bl"></span><span class="corner br"></span>
+        <img id="qr" alt="QR code to open DropPoint">
+      </div>
+      <div class="url" id="url">connecting…</div>
+      <div class="hint">Point a phone camera at this code. Both devices need to be on the same Wi-Fi network — nothing leaves it.</div>
+    </div>
+
+    <div class="log-card">
+      <div class="log-header">
+        <span class="log-title">Incoming transmissions</span>
+        <span class="count" id="count">0 received</span>
+      </div>
+      <div id="log"></div>
+    </div>
+  </div>
+</div>
+
+<script src="/socket.io/socket.io.js"></script>
+<script src="index.js"></script>
+</body>
+</html>

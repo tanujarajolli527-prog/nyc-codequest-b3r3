@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+<title>DropPoint — Send</title>
+<link rel="stylesheet" href="send.css">
+</head>
+<body>
+  <div class="eyebrow">DropPoint · Local Transmission</div>
+  <h1>SEND HERE</h1>
+  <p class="sub">Files go straight to the laptop on this Wi-Fi. No account, no cloud, nothing kept afterward.</p>
+
+  <label class="dropzone" id="dropzone" for="fileInput">
+    <div class="hatch-icon">⇪</div>
+    <div class="dz-title">Tap to choose photos, videos, or files</div>
+    <div class="dz-hint">Multiple files at once is fine</div>
+    <input type="file" id="fileInput" multiple>
+  </label>
+
+  <div class="queue" id="queue"></div>
+
+  <div class="send-bar">
+    <button class="transmit" id="sendBtn" disabled>SELECT FILES TO SEND</button>
+    <div class="status" id="status"></div>
+  </div>
+
+  <footer>Stays on this network</footer>
+
+  <script src="send.js"></script>
+</body>
+</html>
